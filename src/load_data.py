@@ -18,6 +18,6 @@ def load_csv(filepath: str) -> list[dict]:
 
 
 if __name__ == '__main__':
-    data = load_csv('data/weather.csv')
+    data = load_csv('../data/weather.csv')
     print(f"Прочитано строк: {len(data)}")
     print(f"Первая запись: {data[0]}")
