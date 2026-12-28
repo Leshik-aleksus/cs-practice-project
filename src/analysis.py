@@ -110,6 +110,6 @@ def main():
         f.write(f"Средняя температура в New York: {comparison.get('New York', {}).get('avg_temp', 'N/A')}°C\n")
         f.write(f"Средний индекс ощущаемой температуры: {wind_chill} C\n")
 
-
+ 
 if __name__ == '__main__':
     main()
